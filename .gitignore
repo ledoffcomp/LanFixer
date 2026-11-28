@@ -1,0 +1,4 @@
+temp_src.cs
+*.pdb
+*.user
+.playwright-mcp/
