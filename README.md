@@ -35,7 +35,8 @@
 
 ## 🛠 Стек и сборка из исходников
 
-* **Язык и платформа:** C#, .NET, Windows Forms (WinForms), WMI, Windows Registry, Print Spooler`n* **Исходный код:** каталог src/ (src/LanFixer.csproj)
+* **Язык и платформа:** C#, .NET, Windows Forms (WinForms), WMI, Windows Registry, Print Spooler
+* **Исходный код:** каталог src/ (src/LanFixer.csproj)
 
 ```bash
 dotnet build src/LanFixer.csproj -c Release
